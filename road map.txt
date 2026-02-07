@@ -1,0 +1,12 @@
+student-records/
+│
+├── server.js
+├── package.json
+└── views/
+    └── index.html
+
+ essential for this project
+mkdir student-records
+cd student-records
+npm init -y
+npm install express
